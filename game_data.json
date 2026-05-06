@@ -1,0 +1,39 @@
+{
+  "players": {
+    "6933813191": {
+      "cash": 500000,
+      "bank": 0,
+      "username": "user_6933813191",
+      "first_name": "Joueur_6933813191",
+      "total_earned": 0,
+      "total_lost": 0,
+      "braquages_won": 0,
+      "braquages_lost": 0,
+      "robs_successful": 0,
+      "robs_failed": 0,
+      "courses_won": 0,
+      "courses_lost": 0,
+      "casino_won": 0,
+      "casino_lost": 0,
+      "created_at": "2026-05-06T06:12:05.657415"
+    },
+    "7149944840": {
+      "cash": 500000,
+      "bank": 0,
+      "username": "Tymsonn",
+      "first_name": "☰✘𝙃𝙔𝙋𝙉𝙊𝙎𝙀︎° 🥀𒍜➻𝑨𝑩𝒀𝑺𝑺",
+      "total_earned": 300000,
+      "total_lost": 300000,
+      "braquages_won": 0,
+      "braquages_lost": 0,
+      "robs_successful": 0,
+      "robs_failed": 0,
+      "courses_won": 0,
+      "courses_lost": 1,
+      "casino_won": 0,
+      "casino_lost": 0,
+      "created_at": "2026-05-06T06:13:08.947682"
+    }
+  },
+  "last_save": "2026-05-06T06:26:31.578554"
+}
